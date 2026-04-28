@@ -1,0 +1,35 @@
+# Built artifacts
+/build
+/*/build
+/captures
+
+# Gradle
+.gradle/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+
+# Keystore files
+*.jks
+*.keystore
+
+# Local configuration
+local.properties
+
+# Logs
+*.log
+
+# External native builds
+.externalNativeBuild/
+.cxx/
+
+# OS generated
+.DS_Store
+Thumbs.db
